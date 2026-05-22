@@ -1,0 +1,45 @@
+{
+  "links": [
+    {
+      "id": "link-1",
+      "category": "kurikulum_merdeka",
+      "title": "e-Rapor Kurikulum Merdeka (Server Utama)",
+      "url": "http://192.168.1.100:8101",
+      "description": "Server Utama e-Rapor Kurikulum Merdeka di jaringan lokal sekolah. Gunakan jika komputer Anda terhubung ke Wi-Fi sekolah.",
+      "isActive": true,
+      "updatedAt": "2026-05-22T15:12:18.467Z"
+    },
+    {
+      "id": "link-2",
+      "category": "backup_ip",
+      "title": "e-Rapor Kurikulum Merdeka (Link Alternatif Cloud/Ngrok)",
+      "url": "https://erapor.SMPN1Manonjaya.sch.id",
+      "description": "Server cadangan berbasis cloud/tunnels. Bisa diakses dari rumah masing-masing guru tanpa harus terhubung Wi-Fi sekolah.",
+      "isActive": true,
+      "updatedAt": "2026-05-22T15:12:18.468Z"
+    },
+    {
+      "id": "link-4",
+      "category": "panduan",
+      "title": "Buku Panduan Penilaian & Pengisian Deskripsi (Mendikbudristek)",
+      "url": "https://ditpsmp.kemdikbud.go.id/panduan-pembelajaran-dan-asesmen-kurikulum-merdeka/",
+      "description": "Dokumen panduan resmi metode asesmen formatif, sumatif, dan teknis penyusunan deskripsi capaian kompetensi.",
+      "isActive": true,
+      "updatedAt": "2026-05-22T15:12:18.468Z"
+    }
+  ],
+  "announcements": [
+    {
+      "id": "ann-1",
+      "title": "⚠️ Jadwal Batas Akhir Unggah Nilai Semester Genap",
+      "content": "Mohon diperhatikan Bapak/Ibu Wali Kelas dan Guru Mata Pelajaran. Batas akhir pengisian nilai e-Rapor dan pengiriman nilai ke server pusat diperpanjang hingga tanggal 3 Juni 2026 pukul 23:59 WIB. Setelah tanggal tersebut, portal akan dikunci oleh operator untuk sinkronisasi nilai nasional.",
+      "date": "2026-05-22"
+    },
+    {
+      "id": "ann-2",
+      "title": "💡 Tips Mengatasi E-Rapor 'Loading Terlalu Lama'",
+      "content": "Apabila saat mengunggah nilai excel sistem e-rapor mengalami hang atau loading lama, harap cek ukuran file dan bersihkan cache browser Anda atau gunakan link alternatif cloud di atas.",
+      "date": "2026-05-21"
+    }
+  ]
+}

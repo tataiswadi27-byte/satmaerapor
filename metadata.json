@@ -1,0 +1,6 @@
+{
+  "name": "Portal E-Rapor Terpusat",
+  "description": "Dasbor terpusat bagi operator sekolah untuk menyematkan link e-Rapor, link cadangan, panduan, dan pengumuman demi mempermudah akses guru dalam menginput nilai siswa secara lebih efisien, dilengkapi asisten AI generator catatan nilai.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
